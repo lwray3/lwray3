@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Liam Wray</h1>
-<h3 align="center">A hardworking DevOps and Robotics Engineer studying at Western University</h3>
+<h3 align="center">A Robotics Engineer with a Computer Science Degree from Western University </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lwray3&label=Profile%20views&color=0e75b6&style=flat" alt="lwray3" /> </p>
 
